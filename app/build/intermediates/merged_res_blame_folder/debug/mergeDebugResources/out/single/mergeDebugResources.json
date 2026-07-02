@@ -1,0 +1,126 @@
+[
+    {
+        "merged": "com.example.kabakov_v22.app-debug-31:/layout_activity_profile.xml.flat",
+        "source": "com.example.kabakov_v22.app-main-33:/layout/activity_profile.xml"
+    },
+    {
+        "merged": "com.example.kabakov_v22.app-debug-31:/drawable_ic_logout_btn.xml.flat",
+        "source": "com.example.kabakov_v22.app-main-33:/drawable/ic_logout_btn.xml"
+    },
+    {
+        "merged": "com.example.kabakov_v22.app-debug-31:/drawable_ic_settings.xml.flat",
+        "source": "com.example.kabakov_v22.app-main-33:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "com.example.kabakov_v22.app-debug-31:/drawable_bg_card.xml.flat",
+        "source": "com.example.kabakov_v22.app-main-33:/drawable/bg_card.xml"
+    },
+    {
+        "merged": "com.example.kabakov_v22.app-debug-31:/drawable_checkbox_red.xml.flat",
+        "source": "com.example.kabakov_v22.app-main-33:/drawable/checkbox_red.xml"
+    },
+    {
+        "merged": "com.example.kabakov_v22.app-debug-31:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.example.kabakov_v22.app-main-33:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.kabakov_v22.app-debug-31:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.example.kabakov_v22.app-main-33:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.kabakov_v22.app-debug-31:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.example.kabakov_v22.app-main-33:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.kabakov_v22.app-debug-31:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.example.kabakov_v22.app-main-33:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.kabakov_v22.app-debug-31:/drawable_avatar.png.flat",
+        "source": "com.example.kabakov_v22.app-main-33:/drawable/avatar.png"
+    },
+    {
+        "merged": "com.example.kabakov_v22.app-debug-31:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.kabakov_v22.app-main-33:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.kabakov_v22.app-debug-31:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.example.kabakov_v22.app-main-33:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.kabakov_v22.app-debug-31:/drawable_ic_call.xml.flat",
+        "source": "com.example.kabakov_v22.app-main-33:/drawable/ic_call.xml"
+    },
+    {
+        "merged": "com.example.kabakov_v22.app-debug-31:/layout_activity_settings.xml.flat",
+        "source": "com.example.kabakov_v22.app-main-33:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "com.example.kabakov_v22.app-debug-31:/drawable_bg_avatar_circle.xml.flat",
+        "source": "com.example.kabakov_v22.app-main-33:/drawable/bg_avatar_circle.xml"
+    },
+    {
+        "merged": "com.example.kabakov_v22.app-debug-31:/drawable_bg_button_red.xml.flat",
+        "source": "com.example.kabakov_v22.app-main-33:/drawable/bg_button_red.xml"
+    },
+    {
+        "merged": "com.example.kabakov_v22.app-debug-31:/drawable_img.png.flat",
+        "source": "com.example.kabakov_v22.app-main-33:/drawable/img.png"
+    },
+    {
+        "merged": "com.example.kabakov_v22.app-debug-31:/layout_activity_auth.xml.flat",
+        "source": "com.example.kabakov_v22.app-main-33:/layout/activity_auth.xml"
+    },
+    {
+        "merged": "com.example.kabakov_v22.app-debug-31:/drawable_ic_arrow_back.xml.flat",
+        "source": "com.example.kabakov_v22.app-main-33:/drawable/ic_arrow_back.xml"
+    },
+    {
+        "merged": "com.example.kabakov_v22.app-debug-31:/drawable_ic_user.xml.flat",
+        "source": "com.example.kabakov_v22.app-main-33:/drawable/ic_user.xml"
+    },
+    {
+        "merged": "com.example.kabakov_v22.app-debug-31:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.example.kabakov_v22.app-main-33:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.kabakov_v22.app-debug-31:/drawable_ic_location_off.png.flat",
+        "source": "com.example.kabakov_v22.app-main-33:/drawable/ic_location_off.png"
+    },
+    {
+        "merged": "com.example.kabakov_v22.app-debug-31:/drawable_bg_edit_text.xml.flat",
+        "source": "com.example.kabakov_v22.app-main-33:/drawable/bg_edit_text.xml"
+    },
+    {
+        "merged": "com.example.kabakov_v22.app-debug-31:/drawable_ic_exit.xml.flat",
+        "source": "com.example.kabakov_v22.app-main-33:/drawable/ic_exit.xml"
+    },
+    {
+        "merged": "com.example.kabakov_v22.app-debug-31:/drawable_ic_eye.xml.flat",
+        "source": "com.example.kabakov_v22.app-main-33:/drawable/ic_eye.xml"
+    },
+    {
+        "merged": "com.example.kabakov_v22.app-debug-31:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.kabakov_v22.app-main-33:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.kabakov_v22.app-debug-31:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.example.kabakov_v22.app-main-33:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.kabakov_v22.app-debug-31:/drawable_bg_bottom_bar.xml.flat",
+        "source": "com.example.kabakov_v22.app-main-33:/drawable/bg_bottom_bar.xml"
+    },
+    {
+        "merged": "com.example.kabakov_v22.app-debug-31:/drawable_ic_lock.xml.flat",
+        "source": "com.example.kabakov_v22.app-main-33:/drawable/ic_lock.xml"
+    },
+    {
+        "merged": "com.example.kabakov_v22.app-debug-31:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.kabakov_v22.app-main-33:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.kabakov_v22.app-debug-31:/drawable_ic_place.xml.flat",
+        "source": "com.example.kabakov_v22.app-main-33:/drawable/ic_place.xml"
+    }
+]

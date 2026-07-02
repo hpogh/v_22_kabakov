@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="checkbox_unchecked">#BDBDBD</color>
+    <color name="gray_border">#BDBDBD</color>
+    <color name="gray_light">#F5F5F5</color>
+    <color name="gray_text">#9E9E9E</color>
+    <color name="red_dark">#C62828</color>
+    <color name="red_primary">#E53935</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">kabakov_v22</string>
+    <style name="Theme.Kabakov_v22" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/red_primary</item>
+        <item name="colorPrimaryVariant">@color/red_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:windowBackground">@color/white</item>
+    </style>
+</resources>
